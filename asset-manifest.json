@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/x-beats/static/css/main.c3fa93f7.css",
+    "main.js": "/x-beats/static/js/main.e1127979.js",
+    "static/js/453.edc70e01.chunk.js": "/x-beats/static/js/453.edc70e01.chunk.js",
+    "index.html": "/x-beats/index.html",
+    "main.c3fa93f7.css.map": "/x-beats/static/css/main.c3fa93f7.css.map",
+    "main.e1127979.js.map": "/x-beats/static/js/main.e1127979.js.map",
+    "453.edc70e01.chunk.js.map": "/x-beats/static/js/453.edc70e01.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c3fa93f7.css",
+    "static/js/main.e1127979.js"
+  ]
+}
